@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SkyRoute — Airline Flight Route Optimizer (Horizon Edition)
 
 SkyRoute is a Python-based **Airline Flight Route Optimization & Booking System** built around core **Data Structures and Algorithms (DSA)**. It models airports and flight connections as a weighted directed multigraph and provides both a modern desktop GUI (`customtkinter` + `matplotlib`) and an interactive CLI to search optimal routes, explore alternative itineraries, calculate promotional fares, manage flight records, and handle passenger bookings.
@@ -172,3 +173,6 @@ python -m tests.test_features
 
 - Airport coordinates for the 12 core hubs in **Route Network** use a curated geographic layout, while any newly added airports are placed dynamically along a surrounding ring.
 - `project.py` remains an empty placeholder file.
+=======
+# SkyRoute
+>>>>>>> 96c6a8988107b7c147d9e282742b46446f6c2f66
