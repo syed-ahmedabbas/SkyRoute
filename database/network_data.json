@@ -1,0 +1,315 @@
+{
+    "airports": [
+        {
+            "code": "BKK",
+            "name": "Suvarnabhumi Airport",
+            "country": "Thailand",
+            "lat": 13.69,
+            "lon": 100.7501
+        },
+        {
+            "code": "CDG",
+            "name": "Charles de Gaulle",
+            "country": "France",
+            "lat": 49.0097,
+            "lon": 2.5479
+        },
+        {
+            "code": "DOH",
+            "name": "Hamad International",
+            "country": "Qatar",
+            "lat": 25.2731,
+            "lon": 51.6081
+        },
+        {
+            "code": "DXB",
+            "name": "Dubai International",
+            "country": "UAE",
+            "lat": 25.2532,
+            "lon": 55.3657
+        },
+        {
+            "code": "ISB",
+            "name": "Islamabad International",
+            "country": "Pakistan",
+            "lat": 33.549,
+            "lon": 72.8258
+        },
+        {
+            "code": "IST",
+            "name": "Istanbul Airport",
+            "country": "Turkey",
+            "lat": 41.2753,
+            "lon": 28.7519
+        },
+        {
+            "code": "JFK",
+            "name": "John F Kennedy",
+            "country": "USA",
+            "lat": 40.6413,
+            "lon": -73.7781
+        },
+        {
+            "code": "KHI",
+            "name": "Jinnah International",
+            "country": "Pakistan",
+            "lat": 24.9065,
+            "lon": 67.1608
+        },
+        {
+            "code": "KUL",
+            "name": "Kuala Lumpur International",
+            "country": "Malaysia",
+            "lat": 2.7456,
+            "lon": 101.7099
+        },
+        {
+            "code": "LHE",
+            "name": "Allama Iqbal International",
+            "country": "Pakistan",
+            "lat": 31.5216,
+            "lon": 74.4036
+        },
+        {
+            "code": "LHR",
+            "name": "Heathrow Airport",
+            "country": "UK",
+            "lat": 51.47,
+            "lon": -0.4543
+        },
+        {
+            "code": "SIN",
+            "name": "Changi Airport",
+            "country": "Singapore",
+            "lat": 1.3644,
+            "lon": 103.9915
+        }
+    ],
+    "flights": [
+        {
+            "flight_no": "AF302",
+            "source": "CDG",
+            "destination": "JFK",
+            "price": 450.0,
+            "duration": 8.5,
+            "departure": "10:00",
+            "arrival": "18:30"
+        },
+        {
+            "flight_no": "AF304",
+            "source": "CDG",
+            "destination": "LHR",
+            "price": 140.0,
+            "duration": 1.5,
+            "departure": "12:00",
+            "arrival": "13:30"
+        },
+        {
+            "flight_no": "QR202",
+            "source": "DOH",
+            "destination": "LHR",
+            "price": 300.0,
+            "duration": 7.5,
+            "departure": "15:00",
+            "arrival": "22:30"
+        },
+        {
+            "flight_no": "QR205",
+            "source": "DOH",
+            "destination": "CDG",
+            "price": 280.0,
+            "duration": 6.5,
+            "departure": "14:00",
+            "arrival": "20:30"
+        },
+        {
+            "flight_no": "QR403",
+            "source": "DOH",
+            "destination": "SIN",
+            "price": 270.0,
+            "duration": 7.5,
+            "departure": "10:00",
+            "arrival": "17:30"
+        },
+        {
+            "flight_no": "EK201",
+            "source": "DXB",
+            "destination": "LHR",
+            "price": 350.0,
+            "duration": 7.0,
+            "departure": "14:00",
+            "arrival": "21:00"
+        },
+        {
+            "flight_no": "EK204",
+            "source": "DXB",
+            "destination": "CDG",
+            "price": 320.0,
+            "duration": 7.0,
+            "departure": "13:00",
+            "arrival": "20:00"
+        },
+        {
+            "flight_no": "EK207",
+            "source": "DXB",
+            "destination": "SIN",
+            "price": 250.0,
+            "duration": 7.0,
+            "departure": "12:00",
+            "arrival": "19:00"
+        },
+        {
+            "flight_no": "EK402",
+            "source": "DXB",
+            "destination": "BKK",
+            "price": 230.0,
+            "duration": 6.0,
+            "departure": "11:00",
+            "arrival": "17:00"
+        },
+        {
+            "flight_no": "PK105",
+            "source": "ISB",
+            "destination": "DXB",
+            "price": 280.0,
+            "duration": 3.5,
+            "departure": "08:30",
+            "arrival": "12:00"
+        },
+        {
+            "flight_no": "PK106",
+            "source": "ISB",
+            "destination": "DOH",
+            "price": 260.0,
+            "duration": 4.0,
+            "departure": "11:00",
+            "arrival": "15:00"
+        },
+        {
+            "flight_no": "TK203",
+            "source": "IST",
+            "destination": "LHR",
+            "price": 210.0,
+            "duration": 4.0,
+            "departure": "16:00",
+            "arrival": "20:00"
+        },
+        {
+            "flight_no": "TK206",
+            "source": "IST",
+            "destination": "CDG",
+            "price": 180.0,
+            "duration": 3.5,
+            "departure": "15:00",
+            "arrival": "18:30"
+        },
+        {
+            "flight_no": "PK107",
+            "source": "KHI",
+            "destination": "DXB",
+            "price": 220.0,
+            "duration": 2.5,
+            "departure": "06:00",
+            "arrival": "08:30"
+        },
+        {
+            "flight_no": "PK108",
+            "source": "KHI",
+            "destination": "DOH",
+            "price": 240.0,
+            "duration": 3.0,
+            "departure": "07:00",
+            "arrival": "10:00"
+        },
+        {
+            "flight_no": "PK401",
+            "source": "KHI",
+            "destination": "IST",
+            "price": 350.0,
+            "duration": 5.5,
+            "departure": "09:00",
+            "arrival": "14:30"
+        },
+        {
+            "flight_no": "MH210",
+            "source": "KUL",
+            "destination": "BKK",
+            "price": 90.0,
+            "duration": 2.0,
+            "departure": "09:00",
+            "arrival": "11:00"
+        },
+        {
+            "flight_no": "PK101",
+            "source": "LHE",
+            "destination": "DXB",
+            "price": 300.0,
+            "duration": 3.0,
+            "departure": "08:00",
+            "arrival": "11:00"
+        },
+        {
+            "flight_no": "PK102",
+            "source": "LHE",
+            "destination": "DOH",
+            "price": 250.0,
+            "duration": 4.0,
+            "departure": "09:00",
+            "arrival": "13:00"
+        },
+        {
+            "flight_no": "PK103",
+            "source": "LHE",
+            "destination": "IST",
+            "price": 400.0,
+            "duration": 6.0,
+            "departure": "07:00",
+            "arrival": "13:00"
+        },
+        {
+            "flight_no": "PK104",
+            "source": "LHE",
+            "destination": "KHI",
+            "price": 100.0,
+            "duration": 2.0,
+            "departure": "10:00",
+            "arrival": "12:00"
+        },
+        {
+            "flight_no": "BA301",
+            "source": "LHR",
+            "destination": "JFK",
+            "price": 500.0,
+            "duration": 8.0,
+            "departure": "09:00",
+            "arrival": "17:00"
+        },
+        {
+            "flight_no": "BA303",
+            "source": "LHR",
+            "destination": "CDG",
+            "price": 150.0,
+            "duration": 1.5,
+            "departure": "08:00",
+            "arrival": "09:30"
+        },
+        {
+            "flight_no": "SQ208",
+            "source": "SIN",
+            "destination": "KUL",
+            "price": 80.0,
+            "duration": 1.0,
+            "departure": "21:00",
+            "arrival": "22:00"
+        },
+        {
+            "flight_no": "SQ209",
+            "source": "SIN",
+            "destination": "BKK",
+            "price": 120.0,
+            "duration": 2.5,
+            "departure": "20:00",
+            "arrival": "22:30"
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "bookings": {
+        "SR0001": {
+            "booking_id": "SR0001",
+            "name": "Wasif",
+            "phone": "000000000",
+            "email": "wasif@gmail.com",
+            "source": "LHE",
+            "destination": "JFK",
+            "flights": [
+                {
+                    "flight_no": "PK102",
+                    "source": "LHE",
+                    "destination": "DOH",
+                    "price": 250,
+                    "duration": 4.0
+                },
+                {
+                    "flight_no": "QR205",
+                    "source": "DOH",
+                    "destination": "CDG",
+                    "price": 280,
+                    "duration": 6.5
+                },
+                {
+                    "flight_no": "AF302",
+                    "source": "CDG",
+                    "destination": "JFK",
+                    "price": 450,
+                    "duration": 8.5
+                }
+            ],
+            "seats": {
+                "PK102": "1A",
+                "QR205": "1A",
+                "AF302": "1A"
+            },
+            "total_price": 980,
+            "total_duration": 19.0,
+            "status": "CANCELLED"
+        }
+    },
+    "next_booking_number": 2
+}
