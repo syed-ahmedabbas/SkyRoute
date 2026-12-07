@@ -87,15 +87,6 @@
     ],
     "flights": [
         {
-            "flight_no": "AF302",
-            "source": "CDG",
-            "destination": "JFK",
-            "price": 450.0,
-            "duration": 8.5,
-            "departure": "10:00",
-            "arrival": "18:30"
-        },
-        {
             "flight_no": "AF304",
             "source": "CDG",
             "destination": "LHR",
@@ -274,15 +265,6 @@
             "duration": 2.0,
             "departure": "10:00",
             "arrival": "12:00"
-        },
-        {
-            "flight_no": "BA301",
-            "source": "LHR",
-            "destination": "JFK",
-            "price": 500.0,
-            "duration": 8.0,
-            "departure": "09:00",
-            "arrival": "17:00"
         },
         {
             "flight_no": "BA303",
