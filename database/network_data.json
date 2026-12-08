@@ -87,15 +87,6 @@
     ],
     "flights": [
         {
-            "flight_no": "AF304",
-            "source": "CDG",
-            "destination": "LHR",
-            "price": 140.0,
-            "duration": 1.5,
-            "departure": "12:00",
-            "arrival": "13:30"
-        },
-        {
             "flight_no": "QR202",
             "source": "DOH",
             "destination": "LHR",

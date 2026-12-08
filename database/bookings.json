@@ -38,7 +38,86 @@
             "total_price": 980,
             "total_duration": 19.0,
             "status": "CANCELLED"
+        },
+        "SR0002": {
+            "booking_id": "SR0002",
+            "name": "ahmed",
+            "phone": "123",
+            "email": "123@gmail.com",
+            "source": "ISB",
+            "destination": "CDG",
+            "passengers": 1,
+            "flights": [
+                {
+                    "flight_no": "PK106",
+                    "source": "ISB",
+                    "destination": "DOH",
+                    "price": 260.0,
+                    "duration": 4.0,
+                    "departure": "11:00",
+                    "arrival": "15:00"
+                },
+                {
+                    "flight_no": "QR205",
+                    "source": "DOH",
+                    "destination": "CDG",
+                    "price": 280.0,
+                    "duration": 6.5,
+                    "departure": "14:00",
+                    "arrival": "20:30"
+                }
+            ],
+            "seats": {
+                "PK106": "1A",
+                "QR205": "1A"
+            },
+            "seat_assignments": {
+                "PK106": [
+                    "1A"
+                ],
+                "QR205": [
+                    "1A"
+                ]
+            },
+            "original_price": 540.0,
+            "discount_amount": 0,
+            "total_price": 540,
+            "total_duration": 10.5,
+            "status": "CANCELLED"
+        },
+        "SR0003": {
+            "booking_id": "SR0003",
+            "name": "Ahmed",
+            "phone": "123",
+            "email": "123@gmail.com",
+            "source": "ISB",
+            "destination": "DOH",
+            "passengers": 1,
+            "flights": [
+                {
+                    "flight_no": "PK106",
+                    "source": "ISB",
+                    "destination": "DOH",
+                    "price": 260.0,
+                    "duration": 4.0,
+                    "departure": "11:00",
+                    "arrival": "15:00"
+                }
+            ],
+            "seats": {
+                "PK106": "1B"
+            },
+            "seat_assignments": {
+                "PK106": [
+                    "1B"
+                ]
+            },
+            "original_price": 260.0,
+            "discount_amount": 0,
+            "total_price": 260,
+            "total_duration": 4.0,
+            "status": "CONFIRMED"
         }
     },
-    "next_booking_number": 2
+    "next_booking_number": 4
 }
